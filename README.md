@@ -1,203 +1,128 @@
 <div align="center">
 
-<img src="./static/image/MiroFish_logo_compressed.jpeg" alt="MiroFish Logo" width="75%"/>
+<img src="./static/image/MiroFish_logo_compressed.jpeg" alt="MiroFish Logo" width="65%"/>
 
-<a href="https://trendshift.io/repositories/16144" target="_blank"><img src="https://trendshift.io/api/badge/repositories/16144" alt="666ghj%2FMiroFish | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+# Venturally × MiroFish
+### AI-Powered Startup Ecosystem Simulation, GraphRAG Knowledge Map & 12-Month India Market Forecast
 
-简洁通用的群体智能引擎，预测万物
-</br>
-<em>A Simple and Universal Swarm Intelligence Engine, Predicting Anything</em>
+[![Simulation](https://img.shields.io/badge/Simulation-Venturally%20India%20MVP-FF6B35?style=flat-square)](./reports/venturally_report_3874002052d8.md)
+[![Knowledge Graph](https://img.shields.io/badge/Knowledge%20Graph-545%20Nodes%20%7C%20793%20Edges-10B981?style=flat-square)](./reports/venturally_graph_visualization.html)
+[![Report](https://img.shields.io/badge/Prediction%20Report-4%20Sections-3B82F6?style=flat-square)](./reports/venturally_report_3874002052d8.md)
+[![Powered By](https://img.shields.io/badge/Engine-MiroFish%20Swarm%20Intelligence-8B5CF6?style=flat-square)](https://github.com/666ghj/MiroFish)
 
-<a href="https://www.shanda.com/" target="_blank"><img src="./static/image/shanda_logo.png" alt="666ghj%2FMiroFish | Shanda" height="40"/></a>
-
-[![GitHub Stars](https://img.shields.io/github/stars/666ghj/MiroFish?style=flat-square&color=DAA520)](https://github.com/666ghj/MiroFish/stargazers)
-[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/watchers)
-[![GitHub Forks](https://img.shields.io/github/forks/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/network)
-[![Docker](https://img.shields.io/badge/Docker-Build-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/666ghj/MiroFish)
-
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](http://discord.gg/ePf5aPaHnA)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mirofish_ai)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mirofish_ai/)
-
-[English](./README.md) | [中文文档](./README-ZH.md)
+*Rehearsing Venturally's first 12 months in India inside a multi-agent digital world — mapping founders, angels, VCs, incubators, and regulatory bodies across a live GraphRAG memory network.*
 
 </div>
 
-## ⚡ Overview
+---
 
-**MiroFish** is a next-generation AI prediction engine powered by multi-agent technology. By extracting seed information from the real world (such as breaking news, policy drafts, or financial signals), it automatically constructs a high-fidelity parallel digital world. Within this space, thousands of intelligent agents with independent personalities, long-term memory, and behavioral logic freely interact and undergo social evolution. You can inject variables dynamically from a "God's-eye view" to precisely deduce future trajectories — **rehearse the future in a digital sandbox, and win decisions after countless simulations**.
+## 🚀 What is Venturally?
 
-> You only need to: Upload seed materials (data analysis reports or interesting novel stories) and describe your prediction requirements in natural language</br>
-> MiroFish will return: A detailed prediction report and a deeply interactive high-fidelity digital world
+**Venturally** is an AI-powered startup discovery, readiness, pitching, and investment intelligence ecosystem designed to solve the fragmentation of early-stage fundraising and startup discovery in India (replacing scattered pitch decks, static directories, and informal warm-intro networks).
 
-### Our Vision
+### Core Product Pillars
+| Pillar | Purpose | Key Capabilities |
+| :--- | :--- | :--- |
+| **Discover** | Structured startup & investor discovery | Search, filters, verified founder/investor profiles, optional funding status disclosure |
+| **Founder Network** | Community & collaboration hub | Messaging, follows, mentorship, co-founder compatibility, and peer feedback |
+| **Pitch Arena** | Live virtual pitching ("Virtual Shark Tank") | Live-streamed pitch sessions, Gemini Live voice Q&A rehearsal, deal interest tracking |
+| **Venturally TrustMark** | *"Trust you can verify"* | 4-level audit pipeline (`Level 0 Registered` → `Level 1 Identity Verified` → `Level 2 Business Verified` → `Level 3 DPIIT Recognised`) + **100-point Startup Authenticity Score** |
+| **AI Copilots** | 24/7 autonomous preparation & screening | Pitch Deck Coach, Due Diligence Agent, Startup Intelligence Agent, Investor Matching Agent |
 
-MiroFish is dedicated to creating a swarm intelligence mirror that maps reality. By capturing the collective emergence triggered by individual interactions, we break through the limitations of traditional prediction:
+### Trust & Evidence Architecture
+- **Strict Epistemic Boundaries**: AI estimates are never presented as audited facts (`AI estimates are not audited, certified or guaranteed`).
+- **5-Tier Evidence Provenance Labels**: `Founder Reported` · `Document Submitted` · `Source Cross-Checked` · `Independently Verified` · `AI Estimated and Projected`.
+- **100-Point Startup Authenticity Score**: Founder Identity (`15`) + Founder Association (`15`) + Legal Entity (`20`) + Product Existence (`20`) + Operational Evidence (`15`) + Document Consistency (`15`).
+- **Compliance Boundary**: Software-subscription SaaS only — no unregulated securities brokering.
 
-- **At the Macro Level**: We are a rehearsal laboratory for decision-makers, allowing policies and public relations to be tested at zero risk
-- **At the Micro Level**: We are a creative sandbox for individual users — whether deducing novel endings or exploring imaginative scenarios, everything can be fun, playful, and accessible
+---
 
-From serious predictions to playful simulations, we let every "what if" see its outcome, making it possible to predict anything.
+## 🕸️ Graph Relationship Visualization
 
-## 🌐 Live Demo
+MiroFish extracted the Venturally ecosystem documents into a **545-node, 793-edge temporal GraphRAG knowledge graph** (`mirofish_0a36e85cef624454`) powered by Zep Cloud.
 
-Welcome to visit our online demo environment and experience a prediction simulation on trending public opinion events we've prepared for you: [mirofish-live-demo](https://666ghj.github.io/mirofish-demo/)
+- **Interactive Demo**: Open [`reports/venturally_graph_visualization.html`](./reports/venturally_graph_visualization.html) in any browser to pan, zoom, search entities, filter by entity type, toggle edge labels, and inspect relationships.
+- **Raw Graph Data**: [`reports/venturally_graph_data.json`](./reports/venturally_graph_data.json)
 
-## 📸 Screenshots
+### Entity Types Modeled
+| Entity Type | Role in Ecosystem | Examples from Graph |
+| :--- | :--- | :--- |
+| `Venturally` (`Organization`) | Central ecosystem hub | Venturally, Pitch Arena, TrustMark, Founder Network |
+| `StartupFounder` / `Person` | Supply-side builders | Early-stage founders, collegiate entrepreneurs, mentors |
+| `AngelInvestor` / `VentureCapitalFirm` | Demand-side capital | Angel syndicates, micro-VCs, VC analysts |
+| `RegulatoryBody` | Compliance & verification anchors | Startup India, DPIIT, MCA, GST Portal, IP India, UK FCA |
+| `IncubatorAccelerator` | Cohort & campus pipelines | Campus E-Cells (400+), T-Hub, NSRCEL, Atal Incubation Centers |
+| `Entity` | Platform & technical infrastructure | Gemini, Firebase, Cloud Run, AML/KYC, Due Diligence |
 
-<div align="center">
+---
+
+## 📸 Visual Showcase
+
 <table>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图1.png" alt="Screenshot 1" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图2.png" alt="Screenshot 2" width="100%"/></td>
-</tr>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图3.png" alt="Screenshot 3" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图4.png" alt="Screenshot 4" width="100%"/></td>
-</tr>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图5.png" alt="Screenshot 5" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图6.png" alt="Screenshot 6" width="100%"/></td>
-</tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>1. Graph Relationship Visualization — Ecosystem Overview</strong><br/><br/>
+      <img src="./reports/images/graph-overview.jpg" alt="Graph Relationship Visualization Overview" width="100%"/>
+      <br/><sub>Real-time GraphRAG knowledge graph showing entity clusters, color-coded ontology legend, and relationship links.</sub>
+    </td>
+    <td width="50%" align="center">
+      <strong>2. Venturally Hub Cluster (Zoomed View)</strong><br/><br/>
+      <img src="./reports/images/graph-venturally-cluster.jpg" alt="Venturally Central Hub Cluster" width="100%"/>
+      <br/><sub>Venturally's central hub connected to Startup India, IP India, GST Portal, AML/KYC, Firebase, and Fundraising workflows.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>3. Full 545-Node Knowledge Graph Topology</strong><br/><br/>
+      <img src="./reports/images/graph-full-topology.jpg" alt="Full 545-Node Knowledge Graph Topology" width="100%"/>
+      <br/><sub>Macro topology of all 545 entities and 793 relationships across founders, investors, regulators, and AI modules.</sub>
+    </td>
+    <td width="50%" align="center">
+      <strong>4. Prediction Report & Step 5 Deep Interaction</strong><br/><br/>
+      <img src="./reports/images/report-deep-interaction.jpg" alt="Prediction Report and Report Agent Chat" width="100%"/>
+      <br/><sub>Completed 4-section forecast report paired with interactive Report Agent Q&A backed by GraphRAG memory.</sub>
+    </td>
+  </tr>
 </table>
-</div>
 
-## 🎬 Demo Videos
+---
 
-### 1. Wuhan University Public Opinion Simulation + MiroFish Project Introduction
+## 📊 12-Month India Market Simulation & Key Findings
 
-<div align="center">
-<a href="https://www.bilibili.com/video/BV1VYBsBHEMY/" target="_blank"><img src="./static/image/武大模拟演示封面.png" alt="MiroFish Demo Video" width="75%"/></a>
+Read the full 4-section report: **[`reports/venturally_report_3874002052d8.md`](./reports/venturally_report_3874002052d8.md)**
 
-Click the image to watch the complete demo video for prediction using BettaFish-generated "Wuhan University Public Opinion Report"
-</div>
+1. **Marketplace Dynamics (Founder Surge vs. Investor Stall)**:
+   - **Founders adopt first** to escape static directories and access Pitch Arena / AI deck audits.
+   - **Investor liquidity stalls** initially due to deal-flow noise and skepticism toward purely synthetic AI scores.
+2. **Monetization & Pricing**:
+   - **Founder Pro (`$29/mo`)** captures strong willingness-to-pay for unlimited AI deck audits, automated diligence prep, and priority Pitch Arena review.
+   - **Curated Investor Syndicates** unlock institutional monetization via weekly pre-screened, verified deal intelligence digests.
+3. **Minimum Repeatable Product (MRP) & 90-Day Action Plan**:
+   - **Days 1–30**: Campus E-Cell & incubator partnerships (`400+` E-Cells, T-Hub, NSRCEL, AIC) + strict evidence labeling.
+   - **Days 31–60**: *Build in Public* community momentum + Pitch Arena rollout.
+   - **Days 61–90**: Curated angel syndicate digests + Founder Pro conversion.
 
-### 2. Dream of the Red Chamber Lost Ending Simulation
+---
 
-<div align="center">
-<a href="https://www.bilibili.com/video/BV1cPk3BBExq" target="_blank"><img src="./static/image/红楼梦模拟推演封面.jpg" alt="MiroFish Demo Video" width="75%"/></a>
+## 🛠️ Quick Start (Local Development)
 
-Click the image to watch MiroFish's deep prediction of the lost ending based on hundreds of thousands of words from the first 80 chapters of "Dream of the Red Chamber"
-</div>
+### Prerequisites
+- **Node.js** 18+
+- **Python** 3.11–3.12 & **uv**
 
-> **Financial Prediction**, **Political News Prediction** and more examples coming soon...
+### Setup & Run
+1. Copy `.env.example` to `.env` and configure `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL_NAME`, and `ZEP_API_KEY`.
+2. Install dependencies:
+   ```bash
+   npm run setup:all
+   ```
+3. Start Backend (`http://localhost:5001`) and Frontend (`http://localhost:3002`):
+   ```bash
+   npm run dev
+   ```
 
-## 🔄 Workflow
-
-1. **Graph Building**: Seed extraction & Individual/collective memory injection & GraphRAG construction
-2. **Environment Setup**: Entity relationship extraction & Persona generation & Agent configuration injection
-3. **Simulation**: Dual-platform parallel simulation & Auto-parse prediction requirements & Dynamic temporal memory updates
-4. **Report Generation**: ReportAgent with rich toolset for deep interaction with post-simulation environment
-5. **Deep Interaction**: Chat with any agent in the simulated world & Interact with ReportAgent
-
-## 🚀 Quick Start
-
-### Option 1: Source Code Deployment (Recommended)
-
-#### Prerequisites
-
-| Tool | Version | Description | Check Installation |
-|------|---------|-------------|-------------------|
-| **Node.js** | 18+ | Frontend runtime, includes npm | `node -v` |
-| **Python** | ≥3.11, ≤3.12 | Backend runtime | `python --version` |
-| **uv** | Latest | Python package manager | `uv --version` |
-
-#### 1. Configure Environment Variables
-
-```bash
-# Copy the example configuration file
-cp .env.example .env
-
-# Edit the .env file and fill in the required API keys
-```
-
-**Required Environment Variables:**
-
-```env
-# LLM API Configuration (supports any LLM API with OpenAI SDK format)
-# Recommended: Alibaba Qwen-plus model via Bailian Platform: https://bailian.console.aliyun.com/
-# High consumption, try simulations with fewer than 40 rounds first
-LLM_API_KEY=your_api_key
-LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
-LLM_MODEL_NAME=qwen-plus
-
-# Zep Cloud Configuration
-# Free monthly quota is sufficient for simple usage: https://app.getzep.com/
-ZEP_API_KEY=your_zep_api_key
-```
-
-#### 2. Install Dependencies
-
-```bash
-# One-click installation of all dependencies (root + frontend + backend)
-npm run setup:all
-```
-
-Or install step by step:
-
-```bash
-# Install Node dependencies (root + frontend)
-npm run setup
-
-# Install Python dependencies (backend, auto-creates virtual environment)
-npm run setup:backend
-```
-
-#### 3. Start Services
-
-```bash
-# Start both frontend and backend (run from project root)
-npm run dev
-```
-
-**Service URLs:**
-- Frontend: `http://localhost:3000`
-- Backend API: `http://localhost:5001`
-
-**Start Individually:**
-
-```bash
-npm run backend   # Start backend only
-npm run frontend  # Start frontend only
-```
-
-### Option 2: Docker Deployment
-
-```bash
-# 1. Configure environment variables (same as source deployment)
-cp .env.example .env
-
-# 2. Pull image and start
-docker compose up -d
-```
-
-Reads `.env` from root directory by default, maps ports `3000 (frontend) / 5001 (backend)`
-
-> Mirror address for faster pulling is provided as comments in `docker-compose.yml`, replace if needed.
-
-## 📬 Join the Conversation
-
-<div align="center">
-<img src="./static/image/QQ群.png" alt="QQ Group" width="60%"/>
-</div>
-
-&nbsp;
-
-The MiroFish team is recruiting full-time/internship positions. If you're interested in multi-agent simulation and LLM applications, feel free to send your resume to: **mirofish@shanda.com**
+---
 
 ## 📄 Acknowledgments
-
-**MiroFish has received strategic support and incubation from Shanda Group!**
-
-MiroFish's simulation engine is powered by **[OASIS (Open Agent Social Interaction Simulations)](https://github.com/camel-ai/oasis)**, We sincerely thank the CAMEL-AI team for their open-source contributions!
-
-## 📈 Project Statistics
-
-<a href="https://github.com/666ghj/MiroFish">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="static/image/star-history-dark.svg" />
-   <source media="(prefers-color-scheme: light)" srcset="static/image/star-history-light.svg" />
-   <img alt="666ghj/MiroFish Star History Chart" src="static/image/star-history-light.svg" />
- </picture>
-</a>
+- Built on **[MiroFish](https://github.com/666ghj/MiroFish)** (Swarm Intelligence Prediction Engine) & **[OASIS](https://github.com/camel-ai/oasis)** by CAMEL-AI.
+- Memory & GraphRAG powered by **[Zep Cloud](https://app.getzep.com/)**.
